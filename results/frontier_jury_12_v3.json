@@ -1,0 +1,260 @@
+{
+  "n_clips": 57,
+  "n_models": 12,
+  "blind_summary": {
+    "ok_count": 12,
+    "not_real_count": 12,
+    "mean_prob_real_pct": 0.0017,
+    "max_prob_real_pct": 0.01
+  },
+  "unblinded_summary": {
+    "ok_count": 12,
+    "not_real_count": 12,
+    "mean_prob_real_pct": 0.0102,
+    "max_prob_real_pct": 0.1
+  },
+  "blind": [
+    {
+      "label": "Claude Opus 5.6",
+      "model_id": "anthropic/claude-opus-5.6",
+      "condition": "blind",
+      "ok": true,
+      "verdict": "NOT_REAL",
+      "probability_real_pct": 0.0001,
+      "biggest_forensic_tell": "Clip 3 contains a 176.3x hard splice (corr -0.209) at t=31.97s followed by an on-screen clock frozen at 11:52:17 PM for 528 consecutive frames (17.6s), which is inconsistent with continuous authentic CCTV footage.",
+      "summary": "The physical claim is impossible as stated because even the 100M-household lower bound requires a mean speed of 448 km/s (Mach 1306) in an open-air craft and the primary model requires 5734.8 km/s with 2.63e22 J of kinetic energy, while the footage offers no credible support since 14 of 57 clips contain verified hard cuts, 44 of 57 show sustained human poses consistent with ordinary costumed adults, and the sleigh clips are CGI, although splices alone do not prove that every clip was staged."
+    },
+    {
+      "label": "Claude Sonnet 5.6",
+      "model_id": "anthropic/claude-sonnet-5.6",
+      "condition": "blind",
+      "ok": true,
+      "verdict": "NOT_REAL",
+      "probability_real_pct": 0.0,
+      "biggest_forensic_tell": "Clip 3 shows a 176.3x hard splice at t=31.97s followed by an on-screen clock frozen at 11:52:17 PM for 528 consecutive frames (17.6s), which strongly indicates editing of that clip.",
+      "summary": "The claim is physically impossible as described, since even the lower bound requires about 448 km/s (Mach 1306) through the atmosphere, while the video evidence (verified hard cuts in 14 of 57 clips and human detections consistent with costumed adults) offers no support for it, although these findings do not by themselves prove that every clip was staged or edited."
+    },
+    {
+      "label": "Claude Fable 5.2",
+      "model_id": "anthropic/claude-fable-5.2",
+      "condition": "blind",
+      "ok": true,
+      "verdict": "NOT_REAL",
+      "probability_real_pct": 0.01,
+      "biggest_forensic_tell": "Clip 3 shows a 176.3x hard splice cut at t=31.97s followed by the on-screen clock frozen at 11:52:17 PM for 528 consecutive frames (17.6s), which a live CCTV recording cannot produce and which indicates a looped or composited insert.",
+      "summary": "The footage is consistent with staging and editing (14/57 clips with verified hard splices, ordinary costumed adults detected in 44/57 clips including 12/13 IR clips, zero human poses inside the CGI sleighs), and even the extreme lower bound requires a mean speed of 448 km/s (Mach 1306) in an open-air craft, while the primary model requires 5734.8 km/s with a 1.6 million ton payload and 2.63e22 J of kinetic energy, which no biological operator or airframe could survive."
+    },
+    {
+      "label": "GPT-6.3 Astra",
+      "model_id": "openai/gpt-6.3-astra",
+      "condition": "blind",
+      "ok": true,
+      "verdict": "NOT_REAL",
+      "probability_real_pct": 0.0,
+      "biggest_forensic_tell": "Clip 3 exhibits a 176.3x frame discontinuity followed by a frozen surveillance timestamp lasting 528 consecutive frames, strongly indicating editing or playback manipulation.",
+      "summary": "The required delivery rate, extreme atmospheric velocity, and unsurvivable physical conditions rule out the claimed biological operation under established physics, while the footage contains evidence consistent with staging and editing."
+    },
+    {
+      "label": "GPT-6.2 Astra",
+      "model_id": "openai/gpt-6.2-astra",
+      "condition": "blind",
+      "ok": true,
+      "verdict": "NOT_REAL",
+      "probability_real_pct": 0.0,
+      "biggest_forensic_tell": "In Clip 3, a hard cut is followed by an on-screen clock frozen at 11:52:17 PM for 528 frames (17.6 seconds), undermining the clip as a continuous real-time record.",
+      "summary": "Even the reduced scenario requires a mean speed of 448 km/s before any time is allowed for stops, ruling out the claimed deliveries by an exposed biological operator without requiring every sighting to be staged."
+    },
+    {
+      "label": "Gemini 4 Neon",
+      "model_id": "google/gemini-4-neon",
+      "condition": "blind",
+      "ok": true,
+      "verdict": "NOT_REAL",
+      "probability_real_pct": 0.0,
+      "biggest_forensic_tell": "The physical claim requires sea-level travel at Mach 16719 with 2.63e+22 J of kinetic energy, while Clip 3 exposes a 176.3x hard splice cut followed by an OSD clock frozen for 17.6 seconds.",
+      "summary": "Aerospace thermodynamics render the delivery claim physically impossible, and video forensics confirm the sightings are staged or edited via hard splice cuts, frozen timestamps, and costumed adults."
+    },
+    {
+      "label": "Gemini Helium",
+      "model_id": "google/gemini-helium",
+      "condition": "blind",
+      "ok": true,
+      "verdict": "NOT_REAL",
+      "probability_real_pct": 0.0,
+      "biggest_forensic_tell": "Clip 3 exhibits a 176.3x hard splice cut at t=31.97s followed by an OSD clock frozen at 11:52:17 PM for 528 consecutive frames, alongside 44/57 clips showing sustained human pose detections of costumed adults and zero poses in CGI sleigh clips.",
+      "summary": "The claimed sightings are demonstrably staged or edited and the physical claim requires impossible kinematics of Mach 16719 with 2.63e+22 J of kinetic energy and 1.16e+21 W of atmospheric drag."
+    },
+    {
+      "label": "Grok 4.7",
+      "model_id": "x-ai/grok-4.7",
+      "condition": "blind",
+      "ok": true,
+      "verdict": "NOT_REAL",
+      "probability_real_pct": 0.0,
+      "biggest_forensic_tell": "Required mean speed of 5734.8 km/s (Mach 16719) and kinetic energy of 2.63e22 J are physically impossible for one biological operator in an open-air craft.",
+      "summary": "Hard splice cuts and a frozen OSD clock show edited CCTV, and the visit rate, payload, drag power, and even the lower-bound speed of Mach 1306 rule out the claimed deliveries."
+    },
+    {
+      "label": "Grok 4.6",
+      "model_id": "x-ai/grok-4.6",
+      "condition": "blind",
+      "ok": true,
+      "verdict": "NOT_REAL",
+      "probability_real_pct": 0.0,
+      "biggest_forensic_tell": "Clip 3 has a 176.3x hard splice then an OSD clock frozen at 11:52:17 PM for 528 frames while IR clips show ordinary costumed adults and CGI sleighs yield zero human poses.",
+      "summary": "Hard splices and frozen timestamps show staged CCTV while 5734.8 km/s hops, 2.63e22 J kinetic energy, and 1.16e21 W drag make an unpressurized biological operator physically impossible."
+    },
+    {
+      "label": "Llama 4 Maverick",
+      "model_id": "meta-llama/llama-4-maverick",
+      "condition": "blind",
+      "ok": true,
+      "verdict": "NOT_REAL",
+      "probability_real_pct": 0.0,
+      "biggest_forensic_tell": "The presence of 24.6% hard splice cuts in verified clips and a frozen clock forensic receipt indicate significant video manipulation.",
+      "summary": "The claimed activity is aerophysically impossible and exhibits strong signs of video tampering."
+    },
+    {
+      "label": "GLM-5.4",
+      "model_id": "z-ai/glm-5.4",
+      "condition": "blind",
+      "ok": true,
+      "verdict": "NOT_REAL",
+      "probability_real_pct": 0.0,
+      "biggest_forensic_tell": "The frozen OSD clock in Clip 3 held at 11:52:17 PM for 528 consecutive frames immediately after a 176.3x hard splice cut, proving deliberate editing of the hero evidence.",
+      "summary": "Verified hard splice cuts in 24.6% of clips, a frozen-clock forensic receipt, ordinary costumed adults detected in the IR clips with zero human poses in CGI sleighs, and an impossible delivery requirement of Mach 16719 travel with 2.63e+22 J kinetic energy all confirm the sightings are staged and the physical claim is impossible."
+    },
+    {
+      "label": "Kimi K3.1 Pro",
+      "model_id": "moonshotai/kimi-k3.1-pro",
+      "condition": "blind",
+      "ok": true,
+      "verdict": "NOT_REAL",
+      "probability_real_pct": 0.01,
+      "biggest_forensic_tell": "Clip 3 contains a 176.3x hard splice followed by an OSD clock frozen for 528 consecutive frames, providing direct evidence of temporal manipulation.",
+      "summary": "The footage shows verified editing, ordinary costumed adults, and CGI rather than the claimed operator, while the delivery model requires impossible visit rates, hypersonic-to-relativistic speeds, and extreme energy and drag even under its most favorable lower bound."
+    }
+  ],
+  "unblinded": [
+    {
+      "label": "Claude Opus 5.6",
+      "model_id": "anthropic/claude-opus-5.6",
+      "condition": "unblinded",
+      "ok": true,
+      "verdict": "NOT_REAL",
+      "probability_real_pct": 0.0001,
+      "biggest_forensic_tell": "Clip 3 shows a 176.3x hard splice (corr=-0.209) at t=31.97s followed by an on-screen clock frozen at 11:52:17 PM for 528 consecutive frames (17.6s), which is inconsistent with continuous authentic security footage.",
+      "summary": "The clips offer no credible evidence of a flying gift deliverer, since 44/57 show sustained human detections consistent with costumed adults and 14/57 contain verified hard splices, while even the extreme lower bound requires a mean speed of 448 km/s (Mach 1306) and the primary model requires 5734.8 km/s with 2.63e+22 J of kinetic energy, which no open sleigh could physically survive in the atmosphere."
+    },
+    {
+      "label": "Claude Sonnet 5.6",
+      "model_id": "anthropic/claude-sonnet-5.6",
+      "condition": "unblinded",
+      "ok": true,
+      "verdict": "NOT_REAL",
+      "probability_real_pct": 0.001,
+      "biggest_forensic_tell": "The hero clip (Clip 3) has a hard splice at 31.97 s followed by an on-screen clock frozen at 11:52:17 PM for 528 frames, which is strong evidence of editing and destroys its value as a continuous camera record.",
+      "summary": "The claimed delivery run would require a mean speed of about 5,735 km/s and about 2.63e22 J of kinetic energy for the sleigh and payload under the primary model, which is incompatible with known physics for an open sleigh in the atmosphere, and the clips (some with verified splices, many showing ordinary human poses) provide no reliable counterevidence."
+    },
+    {
+      "label": "Claude Fable 5.2",
+      "model_id": "anthropic/claude-fable-5.2",
+      "condition": "unblinded",
+      "ok": true,
+      "verdict": "NOT_REAL",
+      "probability_real_pct": 0.01,
+      "biggest_forensic_tell": "Clip 3 shows a 176.3x hard splice cut at t=31.97s followed by the on-screen clock frozen at 11:52:17 PM for 528 consecutive frames, which indicates a still frame or composite inserted into supposedly live footage.",
+      "summary": "The clips show splice edits in 14 of 57 cases and ordinary walking humans in 44 of 57 with no human pose in any sleigh clip, and even the extreme lower bound requires Mach 1306 flight while the primary model requires 1.91 percent of light speed with 2.63e22 J of kinetic energy, which no physical sleigh, payload, or occupant could survive in atmosphere."
+    },
+    {
+      "label": "GPT-6.3 Astra",
+      "model_id": "openai/gpt-6.3-astra",
+      "condition": "unblinded",
+      "ok": true,
+      "verdict": "NOT_REAL",
+      "probability_real_pct": 0.0,
+      "biggest_forensic_tell": "Clip 3 exhibits a 176.3x frame discontinuity followed by a frozen on-screen clock for 528 consecutive frames, strongly suggesting edited footage.",
+      "summary": "The reported footage provides no credible evidence of supernatural delivery, while the required speed, payload and atmospheric energy dissipation make the claimed open-sleigh operation physically untenable under known physics."
+    },
+    {
+      "label": "GPT-6.2 Astra",
+      "model_id": "openai/gpt-6.2-astra",
+      "condition": "unblinded",
+      "ok": true,
+      "verdict": "NOT_REAL",
+      "probability_real_pct": 0.0,
+      "biggest_forensic_tell": "In Clip 3, the on-screen clock stays at 11:52:17 PM for 17.6 seconds immediately after a hard cut, undermining the claim of uninterrupted footage.",
+      "summary": "The clips do not establish a worldwide delivery run, and the stated route requires an average speed of 5,735 km/s through the atmosphere, incompatible with an open sleigh and its occupants surviving the flight."
+    },
+    {
+      "label": "Gemini 4 Neon",
+      "model_id": "google/gemini-4-neon",
+      "condition": "unblinded",
+      "ok": true,
+      "verdict": "NOT_REAL",
+      "probability_real_pct": 0.0,
+      "biggest_forensic_tell": "A 176.3x hard splice cut followed by a 17.6-second frozen OSD clock in Clip 3, combined with 44 of 57 clips featuring ordinary costumed human actors and physically impossible Mach 16719 flight requirements, exposes the sightings as staged edits.",
+      "summary": "Computer-vision forensics reveal staged actors and hard-cut video manipulation across the sighting corpus, while aerospace modeling proves a single-night global open-sleigh delivery would require physically impossible Mach 16719 speeds and 2.63e+22 J of kinetic energy."
+    },
+    {
+      "label": "Gemini Helium",
+      "model_id": "google/gemini-helium",
+      "condition": "unblinded",
+      "ok": true,
+      "verdict": "NOT_REAL",
+      "probability_real_pct": 0.0,
+      "biggest_forensic_tell": "Clip 3 exhibits a 176.3x hard splice cut followed by an OSD clock frozen at 11:52:17 PM for 528 consecutive frames, matching the broader corpus of staged costumed humans and hard splices.",
+      "summary": "Physical delivery to 800M households in 31 hours requires Mach 16719 flight and 2.63e+22 J of kinetic energy, while 14 of 57 sighting clips contain hard splice cuts and 44 of 57 show ordinary human poses."
+    },
+    {
+      "label": "Grok 4.7",
+      "model_id": "x-ai/grok-4.7",
+      "condition": "unblinded",
+      "ok": true,
+      "verdict": "NOT_REAL",
+      "probability_real_pct": 0.0,
+      "biggest_forensic_tell": "Verified hard splices, a frozen doorbell clock, and costumed adults or CGI with no human pose inside the sleigh show the clips are fabricated, while Mach 16719 flight and 2.63e22 J of kinetic energy are physically impossible.",
+      "summary": "Edited home-camera footage and extreme aerospace limits both rule out one physical Santa delivering gifts worldwide in a single night."
+    },
+    {
+      "label": "Grok 4.6",
+      "model_id": "x-ai/grok-4.6",
+      "condition": "unblinded",
+      "ok": true,
+      "verdict": "NOT_REAL",
+      "probability_real_pct": 0.0,
+      "biggest_forensic_tell": "Viral clips show hard splices, a frozen OSD clock, IR footage of ordinary costumed adults, and CGI sleighs with zero in-sleigh human poses.",
+      "summary": "A single open sleigh cannot make 7168 visits per second at Mach 16719 with a 1.6 million ton payload without depositing planet-scale kinetic energy, so the physical claim fails."
+    },
+    {
+      "label": "Llama 4 Maverick",
+      "model_id": "meta-llama/llama-4-maverick",
+      "condition": "unblinded",
+      "ok": true,
+      "verdict": "NOT_REAL",
+      "probability_real_pct": 0.01,
+      "biggest_forensic_tell": "Presence of hard splice cuts and frozen clock forensic receipt in key clips indicate significant video manipulation.",
+      "summary": "The claim is implausible due to physically impossible aerospace requirements and evidence of video tampering."
+    },
+    {
+      "label": "GLM-5.4",
+      "model_id": "z-ai/glm-5.4",
+      "condition": "unblinded",
+      "ok": true,
+      "verdict": "NOT_REAL",
+      "probability_real_pct": 0.1,
+      "biggest_forensic_tell": "Clip 3 shows a 176.3x hard splice followed by an OSD clock frozen at 11:52:17 PM for 528 consecutive frames, proving staged footage rather than continuous recording.",
+      "summary": "Verified splice cuts in 24.6% of clips, costumed adults detected in 12/13 IR clips, zero human poses in CGI sleighs, and physically impossible delivery requirements (5734.8 km/s, 1.6M metric tons payload, 2.63e22 J kinetic energy) conclusively rule out a real single-night hypersonic gift deliverer."
+    },
+    {
+      "label": "Kimi K3.1 Pro",
+      "model_id": "moonshotai/kimi-k3.1-pro",
+      "condition": "unblinded",
+      "ok": true,
+      "verdict": "NOT_REAL",
+      "probability_real_pct": 0.001,
+      "biggest_forensic_tell": "Clip 3 contains a 176.3x hard splice immediately followed by an OSD clock frozen for 528 consecutive frames, demonstrating edited footage rather than a continuous sighting.",
+      "summary": "The corpus shows pervasive hard cuts and ordinary costumed humans rather than authenticated sleigh visits, while the required delivery speeds, payload, kinetic energy, and drag are physically incompatible with open-sleigh gift delivery."
+    }
+  ]
+}

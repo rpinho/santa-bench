@@ -2,6 +2,8 @@
 
 A deterministic 57-clip computer-vision forensics audit, hypersonic flight-physics check, and 12-model blind frontier AI jury.
 
+- **New (Dec 2026):** [2026 NORAD Santa Telemetry Audit (`norad_2026_telemetry/`)](norad_2026_telemetry/) - Aerospace physics, flat-clock gift counter (`99,024 gifts/sec`), and 2-opt route audit (`48,850` wasted miles) of NORAD's live 2026 CZML flight feed.
+
 ![Video Forensics (1 of 3)](figures/santa_x_card_1_clips.png)
 ![Flight Physics (2 of 3)](figures/santa_x_card_2_physics.png)
 ![Frontier AI Jury (3 of 3)](figures/santa_x_card_3_jury.png)
